@@ -272,6 +272,17 @@ export default function HomePage() {
                   fontSize: '20px',
                   fontWeight: 'bold',
                   color: 'rgba(128,143,180,1)',
+                  marginBottom: '12px',
+                }}
+              >
+                Speezy OTB explores themes of love and toxicity on his 2025 album, You Always Do This. The biggest difference between this album and past releases is the level of detail Speezy brought forth. Incorporating multiple co-producers, Live guitar, and vocalists. Pushing for a dark cinematic edge, You Always Do This is a must-have for hardcore music fans.
+              </p>
+              <p
+                style={{
+                  fontFamily: "'Open Sans', arial",
+                  fontSize: '20px',
+                  fontWeight: 'bold',
+                  color: 'rgba(128,143,180,1)',
                   marginBottom: '24px',
                 }}
               >
