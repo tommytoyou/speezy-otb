@@ -72,7 +72,7 @@ export default function BonusEditionPage() {
             $19.99
           </p>
           <a
-            href="https://shop.speezyotb.com/"
+            href="https://f0p1nv-xk.myshopify.com"
             target="_blank"
             rel="noopener noreferrer"
             style={{

@@ -20,7 +20,7 @@ const products = [
     description: 'The original release. Raw, real, and rooted in resilience. Download and own this album forever.',
     price: '$19.99',
     image: 'https://content.app-sources.com/s/734343533542840351/uploads/Images/YouAlwaysDoThisCover-4558168.jpg?format=webp',
-    href: 'https://shop.speezyotb.com/products/highs-lows-2015?variant=47071635013789',
+    href: 'https://f0p1nv-xk.myshopify.com',
     external: true,
   },
   {
@@ -30,7 +30,7 @@ const products = [
     description: 'Rep the brand. Shop official Speezy OTB merchandise including shirts, hoodies, and more.',
     price: 'From $25.00',
     image: 'https://content.app-sources.com/s/734343533542840351/uploads/Images/Screenshot_2025-11-30_100703-4527195.png?format=webp',
-    href: 'https://shop.speezyotb.com/',
+    href: 'https://f0p1nv-xk.myshopify.com',
     external: true,
   },
 ]

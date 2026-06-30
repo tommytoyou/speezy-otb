@@ -198,7 +198,7 @@ export default function HomePage() {
             $19.99
           </p>
           <a
-            href="https://shop.speezyotb.com/products/highs-lows-2015?variant=47071635013789"
+            href="https://f0p1nv-xk.myshopify.com"
             target="_blank"
             rel="noopener noreferrer"
             style={{ ...ctaStyle, border: '2px solid rgba(129,6,2,1)' }}
